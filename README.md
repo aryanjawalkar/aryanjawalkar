@@ -102,23 +102,12 @@ const aryanJawalkar = {
 
 <br/>
 
-## 📊 GitHub Stats
+## 🔥 GitHub Streak
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aryanjawalkar&show_icons=true&count_private=false&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanjawalkar&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" height="165"/>
 
 <img src="https://streak-stats.demolab.com?user=aryanjawalkar&theme=nord&border=7dd3fc&background=0D1117&stroke=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
 
-</div>
-
-<br/>
-
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=aryanjawalkar&theme=nord&no-frame=true&no-bg=true&margin-w=15&margin-h=15" alt="Trophies"/>
 </div>
 
 <br/>
