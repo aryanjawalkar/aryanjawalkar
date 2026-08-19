@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7dd3fc&height=220&section=header&text=Aryan%20Jawalkar&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%26%20CS%20Student&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7dd3fc&height=220&section=header&text=Aryan%20Jawalkar&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
+
+**Full Stack Developer & CS Student**
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Building+with+React+%2B+Node.js;Shipping+AI-powered+apps+with+OpenAI+%26+Claude;Deploying+on+AWS+%2B+Azure;CS+Student+%7C+Full+Stack+Developer" alt="Typing SVG" />
