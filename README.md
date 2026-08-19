@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7dd3fc&height=220&section=header&text=Aryan%20Jawalkar&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
-
-**Full Stack Developer & CS Student**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7dd3fc&height=250&section=header&text=Aryan%20Jawalkar&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20x%20CS%20Student&descAlignY=52&descSize=18&descAlign=50" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Building+with+React+%2B+Node.js;Shipping+AI-powered+apps+with+OpenAI+%26+Claude;Deploying+on+AWS+%2B+Azure;CS+Student+%7C+Full+Stack+Developer" alt="Typing SVG" />
@@ -108,7 +106,7 @@ const aryanJawalkar = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aryanjawalkar&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=aryanjawalkar&show_icons=true&count_private=false&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanjawalkar&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" height="165"/>
 
 <img src="https://streak-stats.demolab.com?user=aryanjawalkar&theme=nord&border=7dd3fc&background=0D1117&stroke=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
